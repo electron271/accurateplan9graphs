@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="your #1 source for accurate plan9 graphs"
+    />
+    <meta name="keywords" content="accurate,plan9,graphs" />
+    <meta property="og:site_name" content="accurateplan9graphs.com" />
+    <meta property="og:title" content="accurateplan9graphs.com" />
+    <meta
+      property="og:description"
+      content="your #1 source for accurate plan9 graphs"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://accurateplan9graphs.com/" />
+    <meta
+      property="og:image"
+      content="https://accurateplan9graphs.com/files/img/ico/grain.png"
+    />
+    <title>accurate plan9 graphs</title>
+    <link rel="icon" type="image/x-icon" href="files/img/ico/grain.png" />
+    <link rel="stylesheet" href="files/css/index.css" />
+    <script type="text/javascript" src="files/js/index.js"></script>
+    <script type="text/javascript" src="files/js/badges.js"></script>
+  </head>
+
+  <header>
+    <h1>accurateplan9graphs.com</h1>
+  </header>
+
+  <body>
+    <div class="main-content">
+      <div class="content-item graph">
+        <img class="graph-img" src="files/img/osswagness.jpg" />
+        <p class="graph-description">os swagness graph</p>
+        <a
+          class="graph-download-button"
+          onclick="forceDownload('files/img/osswagness.jpg', 'osswagness.jpg')"
+          ><img src="files/img/download.png"
+        /></a>
+      </div>
+      <hr />
+
+      <div class="content-item graph">
+        <img class="graph-img" src="files/img/osbloat.png" />
+        <p class="graph-description">os bloat graph</p>
+        <a
+          class="graph-download-button"
+          onclick="forceDownload('files/img/osbloat.png', 'osbloat.png')"
+          ><img src="files/img/download.png"
+        /></a>
+      </div>
+      <hr />
+
+      <div class="content-item graph">
+        <img class="graph-img" src="files/img/ramusage.jpeg" />
+        <p class="graph-description">ram usage graph</p>
+        <a
+          class="graph-download-button"
+          onclick="forceDownload('files/img/ramusage.jpeg', 'ramusage.jpeg')"
+          ><img src="files/img/download.png"
+        /></a>
+      </div>
+      <hr />
+
+      <div class="content-item cool-fact">
+        <h3 style="text-decoration: underline">COOL PLAN9 FACT!</h3>
+        <p>plan9 was created by john plan 9 in 1845</p>
+        <p>below is a real image of john plan 9</p>
+        <img class="graph-img john" src="files/img/john.png" />
+      </div>
+      <hr />
+
+      <div class="content-item badges">
+        <script>
+          // for every badge in the badges array, create a badge element
+          badges.forEach((badge) => {
+            let badgeElement = document.createElement("img");
+            badgeElement.src = badge;
+            badgeElement.style.width = "88px";
+            document.querySelector(".badges").appendChild(badgeElement);
+          });
+        </script>
+      </div>
+    </div>
+  </body>
+
+  <footer>
+    <p>accurateplan9graphs.com</p>
+  </footer>
+</html>
